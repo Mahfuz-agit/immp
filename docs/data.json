@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "error": "Groq processing failed",
-  "raw_count": 16,
-  "updated": "2026-12-26T02:50:16.659888",
+  "raw_count": 14,
+  "updated": "2026-12-27T02:22:14.285671",
   "sources_checked": 7,
-  "articles_processed": 16
+  "articles_processed": 14
 }
